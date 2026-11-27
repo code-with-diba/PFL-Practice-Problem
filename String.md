@@ -1,4 +1,4 @@
-### 1. Length of a string
+### 1. Length of a string(Without using strlen)
 
 ```c
 #include <stdio.h>
@@ -12,6 +12,18 @@ int main() {
 }
 
 ```
+###  Length of a string(using strlen)
+```c
+#include<stdio.h>
+#include<string.h>
+int main() {
+    char str[100];
+    fgets(str,100,stdin);
+    int length=strlen(str);
+    printf("%d",length-1);
+}
+```
+
 
 ### 2. Copy one string to another
 
