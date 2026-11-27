@@ -25,22 +25,35 @@ int main() {
 ```
 
 
-### 2. Copy one string to another
+### 2. Copy one string to another(Without using strcpy)
 
 ```c
 #include <stdio.h>
 int main() {
-    char str[100], copy[100];
+    char str[100], copystr[100];
     scanf("%[^\n]", str);
     int i = 0;
     while (str[i] != '\0') {
-        copy[i] = str[i];
+        copystr[i] = str[i];
         i++;
     }
-    copy[i] = '\0';
-    printf("Copied string = %s\n", copy);
-    return 0;
+    copystr[i] = '\0';
+    printf("%s", copystr);
 }
+
+```
+
+###  Copy one string to another(using strcpy)
+
+```c
+#include <stdio.h>
+#include <string.h>
+int main() {
+   char str1[]="Hello";
+   char str2[]="World";
+   printf("%s",strcpy(str1,str2));
+}
+
 ```
 
 ### 3. Concatenate two strings
