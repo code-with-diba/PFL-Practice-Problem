@@ -89,7 +89,7 @@ int main() {
     puts(firststr);
 }
 ```
-### 4. Compare two strings
+### 4. Compare two strings(without using strcmp)
 
 ```c
 #include <stdio.h>
@@ -103,6 +103,26 @@ int main() {
     }
     printf("%s\n", equal ? "Equal" : "Not Equal");
     return 0;
+}
+```
+
+### 4. Compare two strings(without using strcmp)
+
+```c
+#include <stdio.h>
+#include <string.h>
+int main() {
+    char str1[]="Hello";
+    char str2[]="Hello";
+    printf("%d\n",strcmp(str1,str2));
+
+    char str3[]="Banana";
+    char str4[]="Apple";
+    printf("%d\n",strcmp(str3,str4));
+
+    char str5[]="Apple";
+    char str6[]="Banana";
+    printf("%d",strcmp(str5,str6));
 }
 ```
 
