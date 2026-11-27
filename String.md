@@ -8,9 +8,9 @@ int main() {
     int length = 0;
     while (str[length] != '\0')
         length++;
-    printf("Length = %d\n", length);
-    return 0;
+    printf("%d", length);
 }
+
 ```
 
 ### 2. Copy one string to another
