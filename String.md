@@ -56,7 +56,7 @@ int main() {
 
 ```
 
-### 3. Concatenate two strings
+### 3. Concatenate two strings(without using strcat)
 
 ```c
 #include <stdio.h>
@@ -77,6 +77,18 @@ int main() {
 }
 ```
 
+###  Concatenate two strings( using strcat)
+
+```c
+#include <stdio.h>
+#include <string.h>
+int main() {
+    char firststr[100]="Hello";
+    char secstr[]="World";
+    strcat(firststr,secstr);
+    puts(firststr);
+}
+```
 ### 4. Compare two strings
 
 ```c
